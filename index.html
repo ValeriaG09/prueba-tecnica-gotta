@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Solicitudes</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gestor de Solicitudes Internas</h1>
+        <p>Administra y realiza seguimiento a las solicitudes.</p>
+    </header>
+
+    <main>
+        <section id="formulario">
+            <h2>Registrar solicitud</h2>
+
+            <form id="requestForm">
+
+<div class="form-group">
+    <label for="requester">Nombre del solicitante</label>
+    <input 
+        type="text" 
+        id="requester" 
+        placeholder="Escribe el nombre"
+    >
+</div>
+
+<div class="form-group">
+    <label for="description">Descripción de la solicitud</label>
+    <textarea 
+        id="description" 
+        placeholder="Describe qué necesitas..."
+    ></textarea>
+</div>
+
+<div class="form-group">
+    <label for="category">Categoría</label>
+    <select id="category">
+        <option value="">Selecciona una categoría</option>
+        <option value="Tecnología">Tecnología</option>
+        <option value="Recursos humanos">Recursos humanos</option>
+        <option value="Administración">Administración</option>
+        <option value="Otra">Otra</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label for="date">Fecha</label>
+    <input type="date" id="date">
+</div>
+
+<div class="form-group">
+    <label for="status">Estado</label>
+    <select id="status">
+        <option value="Pendiente">Pendiente</option>
+        <option value="En proceso">En proceso</option>
+        <option value="Finalizada">Finalizada</option>
+    </select>
+</div>
+
+<button type="submit">Registrar solicitud</button>
+
+            
+            </form>
+        </section>
+
+        <section id="listado">
+    <h2>Solicitudes registradas</h2>
+    <div class="statistics">
+    <div class="stat-card">
+        <h3>Total</h3>
+        <p id="totalRequests">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Pendientes</h3>
+        <p id="pendingRequests">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>En proceso</h3>
+        <p id="inProgressRequests">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Finalizadas</h3>
+        <p id="completedRequests">0</p>
+    </div>
+</div>
+
+    <div class="filters">
+        <div class="form-group">
+            <label for="searchInput">Buscar por solicitante</label>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Escribe un nombre..."
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="statusFilter">Filtrar por estado</label>
+            <select id="statusFilter">
+                <option value="">Todos los estados</option>
+                <option value="Pendiente">Pendiente</option>
+                <option value="En proceso">En proceso</option>
+                <option value="Finalizada">Finalizada</option>
+            </select>
+        </div>
+    </div>
+
+    <div id="requestsContainer">
+        <!-- Aquí mostraremos las solicitudes -->
+    </div>
+</section>
+            
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
